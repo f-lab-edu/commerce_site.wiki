@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/522aa982-3bcb-411d-9344-0a987fd4b5ef", width = 50%>
+  <img src="https://github.com/user-attachments/assets/522aa982-3bcb-411d-9344-0a987fd4b5ef", width = 20%>
 </p>
 
 * eCommerce 사이트의 주요 기능들을 구현한 프로젝트입니다.
