@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/039651f9-4a6e-4c7d-bbb5-5fe062ce72ca)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/522aa982-3bcb-411d-9344-0a987fd4b5ef">
+</p>
 
 * eCommerce 사이트의 주요 기능들을 구현한 프로젝트입니다.
 * 안정적인 성능을 유지하면서 대용량 트래픽을 처리할 수 있는 애플리케이션을 개발하는 것을 목표로 합니다.
