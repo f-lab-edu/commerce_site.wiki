@@ -8,13 +8,12 @@
 
 ***
 
-사용 기술 및 개발 환경
+## 사용 기술 및 개발 환경
 Java, Spring Boot, IntelliJ, JPA, MySQL, Redis, Jenkins, Docker
 
-
 ***
-[Architecture]()
-[ERD]()
-[UseCase]
-[Business Rule]()
-[Technical Issue]()
+[Architecture]()<br>
+[ERD]()<br>
+[UseCase]()<br> 
+[Business Rule]()<br>
+[Technical Issue]()<br>
