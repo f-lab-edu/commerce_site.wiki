@@ -12,6 +12,14 @@
 Java, Spring Boot, IntelliJ, JPA, MySQL, Redis, Jenkins, Docker
 
 ***
+## 요구사항
+### 주요 도메인
+1. [회원]()<br>
+2. [상품]()<br>
+3. [파트너]()<br>
+4. [주문]()<br>
+
+***
 [Architecture]()<br>
 [ERD]()<br>
 [UseCase]()<br> 
