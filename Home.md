@@ -15,8 +15,8 @@ Java, Spring Boot, IntelliJ, JPA, MySQL, Redis, Jenkins, Docker
 ## 요구사항
 ### 주요 도메인
 1. [회원](https://github.com/f-lab-edu/commerce_site/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-:-%ED%9A%8C%EC%9B%90)<br>
-2. [상품](https://github.com/f-lab-edu/commerce_site/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-:-%ED%8C%8C%ED%8A%B8%EB%84%88)<br>
-3. [파트너]()<br>
+2. [상품]()<br>
+3. [파트너](https://github.com/f-lab-edu/commerce_site/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-:-%ED%8C%8C%ED%8A%B8%EB%84%88)<br>
 4. [주문]()<br>
 
 ***
