@@ -21,7 +21,7 @@ Java, Spring Boot, IntelliJ, JPA, MySQL, Redis, Jenkins, Docker
 
 ***
 [Architecture]()<br>
-[ERD]()<br>
+[ERD](https://github.com/f-lab-edu/commerce_site/wiki/ERD)<br>
 [UseCase]()<br> 
 [Business Rule]()<br>
 [Technical Issue]()<br>
